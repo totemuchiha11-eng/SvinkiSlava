@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "doubleclick",
+  "version": "${version}",
+  "name": "Double Click",
+  "description": "Двойной клик ЛКМ/ПКМ по кнопке с настраиваемой рандомной задержкой.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.doubleclick.DoubleClickClient"]
+  },
+  "mixins": [
+    {
+      "config": "doubleclick.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
